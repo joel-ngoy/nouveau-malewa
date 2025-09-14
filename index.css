@@ -1,0 +1,438 @@
+
+
+
+
+*{
+    margin: 0;
+    padding: 0;
+    text-decoration: none;
+}
+
+header{
+    padding: 20px;
+    background-color:black;
+    display: flex;
+    justify-content: space-around;
+  
+}
+
+
+
+  .welcome{
+    margin-right: 15px;
+    padding: 4px 10px;
+    border-radius: 6px;
+    cursor: pointer;
+    background-color: brown;
+    color: aliceblue;
+    display: flex;
+    align-items: center;
+ }
+
+ .imbox{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+ }
+
+
+
+
+.text{
+   color: aliceblue;
+   margin-top: 10px;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   
+    
+}
+
+.imbox img{
+   width: 200px;
+   display: flex;
+   height: 200px;
+   object-fit: cover;    
+   
+
+}
+
+.contenu{
+    display: flex;
+    justify-content: center;
+    gap: 4px;
+    margin-left: 10px;
+    margin-right: 10px;
+    
+}
+
+.contenu .box .imbox{
+    width: 200px;
+    margin: 10px;
+    border: 8px solid #f8f6f6;
+    box-shadow: 20px 15px 35px rgba(0,0,0,0.8);
+}
+
+.menu2{
+    background-image: url(cutlery-near-twig-leaves.jpg);
+    background-size: cover;
+}
+
+.tarif{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: aliceblue;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+
+.copyright{
+   background-color:black;
+   color: white;
+   text-align: center;
+   padding: 10px 0;
+   position: fixed;
+   bottom: 0;
+   left: 0;
+   width: 100%;
+   padding: 20px;
+
+}
+
+  .eclat{
+    background-image: url(ddd.jpg);
+    background-size: cover;
+    width: 100%;
+ }
+
+ .copyrightmenu{
+   background-color: aliceblue;
+   color:white;
+   text-align: center;
+   margin: 10px;
+   padding: 10px 0;
+   position: fixed;
+   bottom: 0;
+   left: 0;
+   width: 100%;
+ }
+
+    a{
+    color: aliceblue;
+    list-style-type:none;
+    
+ }
+
+  .mona{
+    color:white ;
+  }
+
+  .gato{
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    margin-right: 20px;
+
+  }
+
+  .gato img{
+    border-radius: 200px;
+  }
+
+
+  .paraa{
+    color: white;
+  }
+
+   
+
+   
+   
+   .hh{
+    background-color:burlywood;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 80px;
+    padding-top: 80px;
+    text-align: justify;
+    
+   }
+
+   .body3{
+    font-family: arial, sans-serif;
+    max-width: 600px;
+    margin: 50px auto;
+    line-height: 1.6;
+    
+
+   }
+
+   .para2{
+    background-color:white;
+    font-size: 20px;
+    margin-bottom: 16px;
+    font-weight: bold;
+    font-style: italic;
+   }
+
+   .body3{
+    border: solid;
+    background-image: url(trans.jpg);
+    border-radius: 10px;
+    padding: 20px;
+    margin-bottom:100px;
+   }
+
+   .copyright3{
+    text-align: center;
+    color:red;
+    padding: 20px 40px;
+    border-top: 2px solid rgb(12, 12, 12);
+    background:burlywood
+    
+   }
+
+   .copyright3 a{
+    color: black;
+   }
+
+   .bodycontact{
+    background-color: lightseagreen;
+
+   }
+
+
+
+   .maino{
+    display: flex;
+    justify-content: center;
+    background-color: lightslategray;
+    margin: 20px;
+    padding: 20px;
+    
+   }
+
+   .maino2{
+    margin-left: 10px;
+   }
+
+   
+.contactform{
+  
+    justify-content: center;
+    align-items: center;
+    padding: 75px 50px;
+    background-color: #f8f6f6;
+    box-shadow: 5px 15px 50px black;
+    max-width: 500px;
+    margin-top: 1%;
+    margin-bottom: 10%;
+    margin-left: 28%;
+    border-radius: 10px;
+    
+}
+
+.contactform .inputboite{
+    margin-top: 20px;
+    position: relative;
+    width:100%;
+    margin-bottom: 20px;
+}
+
+.contactform h3{
+    color: black;
+    font-size:1.2em;
+    margin: bottom 20px;
+}
+
+.contactform .inputboite input,
+.contactform .inputboite textarea {
+    width:100%;
+    border: 1px solid gray;
+    outline: none;
+    font-size: 16px;
+    font-weight: 300;
+    resize: none;
+}
+
+.contactform .inputboite input[type="submit"]{
+     font-size: 1em;
+    font-weight: 700;
+    color: white;
+    background-color: cadetblue;
+    display: inline-block;
+    cursor: pointer;
+    text-transform: uppercase;
+    text-decoration: none;
+    letter-spacing: 2px;
+    outline: none;
+    border: none;
+    transition: 0.5s;
+    padding: 10px;
+    max-width: 120px;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50px;
+    
+}
+
+.boit{
+   background-color:black;
+   color: white;
+   text-align: center;
+   padding: 10px 0;
+   position: fixed;
+   bottom: 0;
+   left: 0;
+   width: 100%;
+}
+
+ .lien2{
+    display: flex;
+    list-style: none;
+    
+  }
+   a{
+    font-weight: bold;
+    font-style: italic;
+    margin-right: 15px;
+    padding: 4px 10px;
+    border-radius: 6px;
+    cursor: pointer;
+    background-color: brown;
+    color: aliceblue;
+    transition: 0.5s;
+   }
+   
+   .lien3{
+    display: none;
+   }
+    
+   
+
+
+   @media(max-width: 586px){
+       .lien2{
+        display: none;
+       }
+
+      .lien3{
+       display: flex;
+       flex-direction: column;
+       height: 85px;
+       justify-content:space-between;
+       
+
+       }
+      
+       .copyright{
+        color:white;
+       }
+
+      .contenu {
+       display: flex;
+       flex-direction: column;
+       gap: 5px;
+       margin-left: 10px;
+       margin-right: 20px;
+       padding-bottom: 100px;
+     }
+
+     .imbox img {
+      width: 200px;
+      display: flex;
+      height: 200px;
+      object-fit: cover;
+      margin: 10px;
+  
+    }
+    
+    .paraa {
+     margin-top: 5px;
+     font-size: medium;
+     color: white;
+   }
+   
+   .tarif{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: aliceblue;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+  }
+
+   .mona{
+    color:white ;
+   }
+   
+   .contactform {
+    justify-content: center;
+    align-items: center;
+    padding: 75px 50px;
+    background-color: #f8f6f6;
+    box-shadow: 5px 15px 50px black;
+    max-width: 500px;
+    margin-top: 7%;
+    margin-left: 22%;
+    border-radius: 10px;
+    margin-bottom: 20%;
+    padding-bottom: 1%;
+    margin-right: 42px;
+  }
+   
+  .maino2{
+    color:blue;
+    font-size: medium;
+   }
+    
+   a {
+    font-weight: bold;
+    font-style: italic;
+    margin-right: 15px;
+    padding: 4px 10px;
+    border-radius: 6px;
+    cursor: pointer;
+    background-color: brown;
+    color: aliceblue;
+    transition: 0.5s;
+ }
+
+  .body3 {
+    border: solid;
+    background-image: url(trans.jpg);
+    border-radius: 10px;
+    padding: 20px;
+    margin-bottom: 100px;
+    margin: 20px;
+ }
+   
+ .hh {
+    background-color: burlywood;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 80px;
+    padding-top: 80px;
+    text-align: justify;
+  }
+   
+    .copyright {
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 10px 0;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    padding: 20px;
+  }
+
+   }
